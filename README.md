@@ -1,2 +1,2 @@
 # cdn-dump1
-Dump CDN 1
+CDN 1 of BetterGIF
